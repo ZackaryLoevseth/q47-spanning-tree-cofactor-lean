@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Q47.score_polynomial",
+    "Q47.score_difference",
+    "Q47.balanced_split_feasible",
+    "Q47.imbalance_gap",
+    "Q47.fixed_split_maximum",
+    "Q47.split_3r1",
+    "Q47.split_3r2",
+    "Q47.candidate_attachment",
+    "Q47.candidate_penalty_bound",
+    "Q47.score_eq_scaled_bracket",
+    "Q47.bracket_fixed_split_maximum",
+    "Q47.degree_x",
+    "Q47.degree_core",
+    "Q47.covered_cofactor_blocks",
+    "Q47.shifted_posDef",
+    "Q47.covered_cofactor_det"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

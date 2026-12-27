@@ -1,0 +1,192 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Covered-graph Laplacian cofactors and attachment optimization",
+    "description": "The attachment optimization is verified symbolically for integer parameters, including the feasibility and gap estimates. For an actual finite SimpleGraph with covered core and two specified nonadjacent vertices, the degree and cofactor block formulas, positive definiteness of the shifted core Laplacian, and the resulting determinant identity are also proved. The graph-to-spanning-tree count via the matrix-tree theorem, spectral tripartite evaluation, full graph saturation and extremal classification are outside the verified scope.",
+    "authors": [
+      "Zackary Loevseth"
+    ],
+    "responsible_maintainers": [
+      "Zackary Loevseth"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C05",
+      "05C50"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Maximum spanning-tree counts of K4-free graphs of diameter three",
+      "authors": [
+        "Zackary Loevseth"
+      ],
+      "type": "other",
+      "location": "Companion manuscript, private draft dated December 26, 2026; not yet assigned a public identifier.",
+      "relationship": "formalizes",
+      "note": "Attachment arithmetic and actual covered-host determinant reduction. Only the exact compared supporting statements are formalized, not the manuscript theorem as a whole."
+    },
+    {
+      "title": "Damnjanović, Maccarello and Ranđelović: source problem (Problem 6.1)",
+      "id": "https://arxiv.org/abs/2612.37954v1",
+      "type": "paper",
+      "relationship": "background",
+      "note": "The source motivating the companion manuscript; its full theorem is not asserted to be formalized here."
+    }
+  ],
+  "status": {
+    "scope": "The attachment optimization is verified symbolically for integer parameters, including the feasibility and gap estimates. For an actual finite SimpleGraph with covered core and two specified nonadjacent vertices, the degree and cofactor block formulas, positive definiteness of the shifted core Laplacian, and the resulting determinant identity are also proved. The graph-to-spanning-tree count via the matrix-tree theorem, spectral tripartite evaluation, full graph saturation and extremal classification are outside the verified scope.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "GPT (OpenAI)"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Independent research lanes authored and ported Lean source, checked statement scope, and ran pinned Lean compilation and axiom checks."
+      }
+    ],
+    "notes": "Zackary Loevseth designed the orchestration and verification workflow."
+  },
+  "fidelity": {
+    "divergences": "The graph-to-spanning-tree count via the matrix-tree theorem, spectral tripartite evaluation, full graph saturation and extremal classification are outside the verified scope. The statement and proof are presented in the Challenge and Solution modules, with exactly the stated hypotheses."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewers": [
+      "GPT (OpenAI)"
+    ],
+    "notes": "Separate scoped statement review and direct independent compiler/axiom checks. Official Palomar comparator and editorial review have not yet occurred."
+  },
+  "alignment": {
+    "statements": [
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.score_polynomial",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.score_difference",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.balanced_split_feasible",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.imbalance_gap",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.fixed_split_maximum",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.split_3r1",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.split_3r2",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.candidate_attachment",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.candidate_penalty_bound",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.score_eq_scaled_bracket",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.bracket_fixed_split_maximum",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.degree_x",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.degree_core",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.covered_cofactor_blocks",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.shifted_posDef",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Attachment arithmetic and actual covered-host determinant reduction",
+        "lean": "Q47.covered_cofactor_det",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      }
+    ]
+  },
+  "acknowledgements": "Lean 4 and Mathlib."
+}
